@@ -1,0 +1,202 @@
+{
+  "manifest_version": "v1",
+  "format": "ndjson",
+  "base_token": "Zm0bbA6DaavXqnsXum5cbqX9nqd",
+  "table_id": "tblwc9q3KjOKWP0U",
+  "rev": 140,
+  "timezone": "Asia/Shanghai",
+  "query_context": {
+    "field_scope": "all_fields",
+    "record_scope": "all_records"
+  },
+  "requested_limit": 200,
+  "records_count": 15,
+  "page_count": 1,
+  "has_more": false,
+  "record_file": "/workspace/tblwc9q3KjOKWP0U_20261130_083420_310.ndjson",
+  "record_file_size_bytes": 18874,
+  "manifest_file": "/workspace/tblwc9q3KjOKWP0U_20261130_083420_310.manifest.json",
+  "columns": {
+    "record_id": {
+      "physical_type": "string",
+      "stats": {
+        "max_length": 16
+      },
+      "example": "reczz28a9amLguWy"
+    },
+    "主办方": {
+      "field_id": "fldSq4YurJ",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 58
+      },
+      "example": "唐软"
+    },
+    "主办方层级": {
+      "field_id": "fldQdM4V54",
+      "field_type": "select",
+      "physical_type": "array<string>",
+      "stats": {
+        "empty_count": 1,
+        "max_length": 1,
+        "avg_length": 0.9333333333333333
+      },
+      "example": [
+        "普通机构"
+      ]
+    },
+    "可否路演或设展": {
+      "field_id": "fldVzbDFiR",
+      "field_type": "select",
+      "physical_type": "array<string>",
+      "stats": {
+        "empty_count": 0,
+        "max_length": 1,
+        "avg_length": 1
+      },
+      "example": [
+        "未确认"
+      ]
+    },
+    "城市与场馆": {
+      "field_id": "fldEApMtVG",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 31
+      },
+      "example": "四川省成都市·四川广播电视台"
+    },
+    "开始时间": {
+      "field_id": "fldDvB74ey",
+      "field_type": "datetime",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 1,
+        "min": "2026-12-03T09:00:00.000+08:00",
+        "max": "2027-10-20T09:00:00.000+08:00"
+      },
+      "example": "2026-12-25T13:30:00.000+08:00"
+    },
+    "抓取日期": {
+      "field_id": "fldujRBFs8",
+      "field_type": "datetime",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "min": "2026-11-16T08:30:00.000+08:00",
+        "max": "2026-11-30T00:00:00.000+08:00"
+      },
+      "example": "2026-11-16T08:30:00.000+08:00"
+    },
+    "报名链接": {
+      "field_id": "fldok3RWbR",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 1,
+        "max_length": 210
+      },
+      "example": "[https://ceieaexpo.cn/](https://ceieaexpo.cn/)"
+    },
+    "提醒状态": {
+      "field_id": "fld9LZcKhA",
+      "field_type": "select",
+      "physical_type": "array<string>",
+      "stats": {
+        "empty_count": 0,
+        "max_length": 1,
+        "avg_length": 1
+      },
+      "example": [
+        "已排期"
+      ]
+    },
+    "日历ID": {
+      "field_id": "fldWjTZsQ2",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 12,
+        "max_length": 57
+      },
+      "example": "feishu.cn_SWi1Uv0eKz1ZL9wRrLYoEe@group.calendar.feishu.cn"
+    },
+    "日程ID": {
+      "field_id": "fldxbqTm5z",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 12,
+        "max_length": 38
+      },
+      "example": "9920d97e-f417-4869-84a0-7631b3e6541e_0"
+    },
+    "是否有参加意向": {
+      "field_id": "fld8aGvIBT",
+      "field_type": "checkbox",
+      "physical_type": "boolean",
+      "stats": {
+        "true_count": 4
+      },
+      "example": true
+    },
+    "来源URL": {
+      "field_id": "fldF2PixwO",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 210
+      },
+      "example": "[https://ceieaexpo.cn/](https://ceieaexpo.cn/)"
+    },
+    "活动名称": {
+      "field_id": "fldZd1iZg7",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 43
+      },
+      "example": "CPE中国幼教展（2027）"
+    },
+    "类别": {
+      "field_id": "fldzZPMuPh",
+      "field_type": "select",
+      "physical_type": "array<string>",
+      "stats": {
+        "empty_count": 0,
+        "max_length": 1,
+        "avg_length": 1
+      },
+      "example": [
+        "C 行业大会与展会"
+      ]
+    },
+    "结束时间": {
+      "field_id": "fldVHV4oXT",
+      "field_type": "datetime",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 1,
+        "min": "2026-12-03T11:00:00.000+08:00",
+        "max": "2027-10-20T11:00:00.000+08:00"
+      },
+      "example": "2026-12-25T15:30:00.000+08:00"
+    },
+    "评分依据": {
+      "field_id": "fldlaWpXJl",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 228
+      },
+      "example": "评分 54 分（W1 10+W2 20+W3 15+W4 3+W5 6）。面向个人的理财与投资课程滚动开班，非机构股权融资对接，与业务线无关。 低于55分，建议动作放弃。"
+    }
+  }
+}
